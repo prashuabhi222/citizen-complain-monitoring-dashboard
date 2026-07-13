@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEA Citizen Complaint Monitoring System</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",Arial,sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    background:#0b1f3a;
+    color:white;
+    padding:25px;
+}
+
+
+.logo{
+    text-align:center;
+    border-bottom:1px solid #334155;
+    padding-bottom:20px;
+    margin-bottom:25px;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.logo p{
+    font-size:13px;
+    color:#cbd5e1;
+}
+
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+
+    padding:15px;
+    margin:12px 0;
+    background:#132f52;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+.menu li:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+/* Main */
+
+.main{
+
+    margin-left:260px;
+
+}
+
+
+
+/* Header */
+
+.header{
+
+    background:white;
+    padding:20px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px #ccc;
+
+}
+
+
+.header h1{
+
+    color:#0b1f3a;
+    font-size:25px;
+
+}
+
+
+.officer{
+
+    background:#0b1f3a;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+
+}
+
+
+
+/* Dashboard Cards */
+
+
+.dashboard{
+
+    padding:25px;
+
+}
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+
+}
+
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+    text-align:center;
+
+}
+
+
+.card h2{
+
+    font-size:35px;
+    color:#0b1f3a;
+
+}
+
+
+.card p{
+
+    margin-top:10px;
+    color:#475569;
+
+}
+
+
+.total{
+    border-top:5px solid #2563eb;
+}
+
+.new{
+    border-top:5px solid #dc2626;
+}
+
+.investigation{
+    border-top:5px solid #f59e0b;
+}
+
+.completed{
+    border-top:5px solid #16a34a;
+}
+
+.escalated{
+    border-top:5px solid #7c3aed;
+}
+
+
+
+/* Section */
+
+
+.section{
+
+    margin:25px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+
+}
+
+
+.section h2{
+
+    color:#0b1f3a;
+    margin-bottom:20px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+
+<div class="logo">
+
+<h2>LEA PORTAL</h2>
+<p>Citizen Complaint Monitoring</p>
+
+</div>
+
+
+<ul class="menu">
+
+<li>🏠 Dashboard</li>
+
+<li>📋 Complaint Monitoring</li>
+
+<li>🔍 Investigation Cases</li>
+
+<li>👮 Officers</li>
+
+<li>📊 Reports</li>
+
+<li>🗃 Case Records</li>
+
+<li>⚙ System Settings</li>
+
+</ul>
+
+
+</div>
+
+
+
+<!-- Main Content -->
+
+
+<div class="main">
+
+
+<div class="header">
+
+
+<h1>
+LEA Citizen Complaint Monitoring System
+</h1>
+
+
+<div class="officer">
+
+Officer: Inspector Admin
+
+</div>
+
+
+</div>
+
+
+
+<div class="dashboard">
+
+
+<div class="cards">
+
+
+<div class="card total">
+
+<h2>1250</h2>
+<p>Total Complaints</p>
+
+</div>
+
+
+<div class="card new">
+
+<h2>120</h2>
+<p>New Complaints</p>
+
+</div>
+
+
+<div class="card investigation">
+
+<h2>350</h2>
+<p>Under Investigation</p>
+
+</div>
+
+
+<div class="card completed">
+
+<h2>720</h2>
+<p>Resolved Cases</p>
+
+</div>
+
+
+<div class="card escalated">
+
+<h2>60</h2>
+<p>Escalated Cases</p>
+
+</div>
+
+
+</div>
+
+</div><!-- Complaint Monitoring Section -->
+
+<div class="section">
+
+<h2>📋 Complaint Monitoring</h2>
+
+<table>
+
+<tr>
+<th>Complaint ID</th>
+<th>Citizen Name</th>
+<th>Category</th>
+<th>Assigned Officer</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>LEA-1001</td>
+<td>Raj Kumar</td>
+<td>Cyber Crime</td>
+<td>Officer Sharma</td>
+<td>07-07-2026</td>
+<td style="color:red;font-weight:bold;">New</td>
+</tr>
+
+
+<tr>
+<td>LEA-1002</td>
+<td>Priya Singh</td>
+<td>Public Safety</td>
+<td>Officer Verma</td>
+<td>06-07-2026</td>
+<td style="color:orange;font-weight:bold;">Investigation</td>
+</tr>
+
+
+<tr>
+<td>LEA-1003</td>
+<td>Amit Joshi</td>
+<td>Traffic Violation</td>
+<td>Officer Khan</td>
+<td>05-07-2026</td>
+<td style="color:green;font-weight:bold;">Resolved</td>
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+<!-- Add Table CSS -->
+
+<style>
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+
+table th{
+
+background:#0b1f3a;
+color:white;
+padding:15px;
+text-align:left;
+
+}
+
+
+table td{
+
+padding:14px;
+border-bottom:1px solid #ddd;
+
+}
+
+
+
+</style>
+
+
+
+
+<!-- Priority Complaints -->
+
+
+<div class="section">
+
+
+<h2>🚨 Priority Complaint Monitoring</h2>
+
+
+<div class="priority-box">
+
+
+<div class="priority critical">
+
+<h3>Critical</h3>
+<p>15 Cases</p>
+
+</div>
+
+
+<div class="priority high">
+
+<h3>High</h3>
+<p>45 Cases</p>
+
+</div>
+
+
+<div class="priority medium">
+
+<h3>Medium</h3>
+<p>120 Cases</p>
+
+</div>
+
+
+<div class="priority low">
+
+<h3>Low</h3>
+<p>200 Cases</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<style>
+
+
+.priority-box{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+
+}
+
+
+
+.priority{
+
+padding:25px;
+border-radius:10px;
+color:white;
+text-align:center;
+
+}
+
+
+.critical{
+
+background:#b91c1c;
+
+}
+
+
+.high{
+
+background:#ea580c;
+
+}
+
+
+.medium{
+
+background:#ca8a04;
+
+}
+
+
+.low{
+
+background:#16a34a;
+
+}
+
+
+
+</style>
+
+
+
+
+
+<!-- Department Performance -->
+
+
+<div class="section">
+
+
+<h2>🏢 Department Performance</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>Department</th>
+<th>Total Cases</th>
+<th>Resolved</th>
+<th>Efficiency</th>
+
+</tr>
+
+
+<tr>
+
+<td>Cyber Crime Unit</td>
+<td>250</td>
+<td>210</td>
+<td>84%</td>
+
+</tr>
+
+
+<tr>
+
+<td>Traffic Division</td>
+<td>400</td>
+<td>350</td>
+<td>87%</td>
+
+</tr>
+
+
+<tr>
+
+<td>Investigation Unit</td>
+<td>600</td>
+<td>480</td>
+<td>80%</td>
+
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+
+<!-- Official Reports -->
+
+
+<div class="section">
+
+
+<h2>📊 Official Reports</h2>
+
+
+<div class="report-card">
+
+
+<p>Monthly Complaint Report</p>
+
+<button>View Report</button>
+
+
+</div>
+
+
+<div class="report-card">
+
+
+<p>Officer Performance Report</p>
+
+<button>View Report</button>
+
+
+</div>
+
+
+<div class="report-card">
+
+
+<p>Case Disposal Report</p>
+
+<button>View Report</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<style>
+
+
+.report-card{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#f8fafc;
+padding:18px;
+margin:12px 0;
+border-radius:8px;
+
+}
+
+
+button{
+
+background:#0b1f3a;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+
+}
+
+
+button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+
+</style>
+
+
+
+<footer style="
+background:#0b1f3a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+">
+
+<p>
+LEA Citizen Complaint Monitoring System © 2026
+</p>
+
+</footer>
+
+
+
+</div>
+
+</body>
+
+</html>
